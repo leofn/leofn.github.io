@@ -4,7 +4,7 @@ title: "Publications"
 
 ## Publications
 
-For a full and updated list, see my [Google Scholar](https://scholar.google.com/citations?user=essj6yQAAAAJ) or [ORCID](https://orcid.org/0000-0003-2907-8338) profiles.
+For a full and updated list, see my [Google Scholar](https://scholar.google.com/citations?user=essj6yQAAAAJ) or [ORCID](https://orcid.org/0000-0003-2929-1115) profiles.
 
 ---
 

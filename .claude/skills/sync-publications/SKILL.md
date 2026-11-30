@@ -8,7 +8,7 @@ description: Sincronizar e verificar a página de publicações (content/publica
 Mantém `content/publications/_index.md` em dia com o perfil do Scholar e garante que todo DOI aponta para o artigo certo. Identificadores do autor:
 
 - **Google Scholar:** `essj6yQAAAAJ` → `https://scholar.google.com/citations?user=essj6yQAAAAJ`
-- **ORCID:** `0000-0003-2907-8338`
+- **ORCID:** `0000-0003-2929-1115`
 
 ## 1. Puxar a lista completa do Scholar
 
